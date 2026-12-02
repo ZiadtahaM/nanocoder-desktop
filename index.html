@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>nanocoder-desktop</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:48px 24px}
+h1{font-size:2rem;margin:0 0 8px}
+.desc{color:#9da7b3;font-size:1.1rem;margin:0 0 8px}
+.forknote{background:#1c2129;border:1px solid #30363d;border-radius:8px;padding:10px 14px;color:#9da7b3;font-size:.9rem;margin:16px 0}
+.forknote a{color:#6ea8fe}
+article{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:24px 28px;margin-top:20px}
+article h1,article h2,article h3{margin-top:1.2em}
+article a{color:#6ea8fe}
+article img{max-width:100%}
+article pre{background:#0d1117;padding:12px;border-radius:8px;overflow-x:auto}
+article code{background:#1c2129;padding:2px 6px;border-radius:4px;font-size:.9em}
+article pre code{background:none;padding:0}
+footer{margin-top:28px;font-size:.95rem}
+footer a{color:#6ea8fe;text-decoration:none;border:1px solid #30363d;border-radius:8px;padding:10px 16px;display:inline-block}
+</style></head><body><main>
+<h1>nanocoder-desktop</h1>
+<p class="desc">A local-first desktop workspace for durable project chats, file browsing, Git re</p>
+<div class="forknote">This is a fork of <a href="https://github.com/Nano-Collective/nanocoder-desktop">Nano-Collective/nanocoder-desktop</a>, kept for reference and contributions. It is not an original project.</div>
+<article><h1>Nanocoder Desktop</h1>
+<p>Built by the <a href="https://nanocollective.org" rel="nofollow">Nano Collective</a> — a community collective building AI tooling not for profit, but for the community.</p>
+<p>A local-first desktop workspace around <a href="https://github.com/Nano-Collective/nanocoder">Nanocoder</a>: durable project chats, file browsing, Git review, a terminal and an isolated browser the agent can use.</p>
+<div class="markdown-alert markdown-alert-note"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Note</p><p><strong>Pre-v0.1.</strong> Nanocoder Desktop is being built in the open. There is no release yet, stability is not promised, and anything here can change.</p>
+</div>
+<h2>What it will do</h2>
+<p>Nanocoder Desktop is for handing a task to Nanocoder and reviewing the result, without living in a terminal. The first release is planned to let you:</p>
+<ul>
+<li>add a project and start or resume its Nanocoder chats, with streamed reasoning, tool calls and approvals;</li>
+<li>delegate bounded subtasks and follow each one;</li>
+<li>browse files and review the repository's real Git changes, then send comments back to the chat;</li>
+<li>run the project in an integrated terminal;</li>
+<li>let Nanocoder inspect and act in an isolated in-app browser, with approval for sensitive actions;</li>
+<li>close everything, relaunch, and continue the same chat.</li>
+</ul>
+<p>It does not add a second agent. Nanocoder keeps its models, prompts, tools, approvals, MCP servers and chat history; the desktop is the workspace around it. It is not an IDE.</p>
+<p>Like every Nano Collective project, it aims to be <strong>privacy-respecting</strong>, <strong>local-first</strong> and <strong>open for all</strong>: provider keys stay in Nanocoder's own configuration, and projects, chats and the agent stay on your machine.</p>
+<h2>Quick start</h2>
+<p>There is nothing to install yet. The first builds will be alpha prereleases on <a href="https://github.com/Nano-Collective/nanocoder-desktop/releases">GitHub Releases</a>. To help build it, see <a href="CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
+<h2>Status</h2>
+<ul>
+<li>Approved for build by the Nano Collective on 12 October 2026. The case for building it is the <a href="https://docs.nanocollective.org/collective/whitepapers/nanocoder-desktop" rel="nofollow">Nanocoder Desktop whitepaper</a>.</li>
+<li>Work follows the phases in the <a href="planning/roadmap.md">roadmap</a>, starting with the repository scaffold.</li>
+<li>Open work is listed in the <a href="https://github.com/Nano-Collective/nanocoder-desktop/issues/17" data-hovercard-type="issue" data-hovercard-url="/Nano-Collective/nanocoder-desktop/issues/17/hovercard">work list</a>.</li>
+</ul>
+<h2>Documentation</h2>
+<ul>
+<li><a href="planning/index.md">Planning set</a>: scope, architecture, ACP integration, security, features and roadmap.</li>
+<li><a href="DESIGN.md">Design</a>: how the app looks.</li>
+<li>User documentation will live in <a href="docs/"><code class="notranslate">docs/</code></a> and on <a href="https://docs.nanocollective.org" rel="nofollow">docs.nanocollective.org</a> once there is something to use.</li>
+</ul>
+<h2>Community</h2>
+<p>The Nano Collective is a community-led group building open-source AI tools for the people who use them. Contributions of every shape are welcome.</p>
+<ul>
+<li><strong>Contribute</strong>: see <a href="CONTRIBUTING.md">CONTRIBUTING.md</a> for how to get started.</li>
+<li><strong>The Nano Collective</strong>: <a href="https://nanocollective.org" rel="nofollow">nanocollective.org</a> · <a href="https://docs.nanocollective.org" rel="nofollow">docs</a> · <a href="https://github.com/Nano-Collective">GitHub</a> · <a href="https://discord.gg/ktPDV6rekE" rel="nofollow">Discord</a></li>
+<li><strong>Support the work</strong>: the <a href="https://docs.nanocollective.org/collective/organisation/support" rel="nofollow">Support page</a> covers donations and sponsorship.</li>
+<li><strong>Paid contribution</strong>: the <a href="https://docs.nanocollective.org/collective/organisation/economics-charter" rel="nofollow">Economics Charter</a> sets out how scoped paid work happens.</li>
+</ul>
+<h2>Licence</h2>
+<p>MIT. See <a href="LICENSE">LICENSE</a>.</p></article>
+<footer><a href="https://github.com/ZiadtahaM/nanocoder-desktop">View on GitHub</a></footer>
+</main></body></html>
